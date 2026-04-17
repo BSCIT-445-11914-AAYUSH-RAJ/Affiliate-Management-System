@@ -11,7 +11,7 @@ Follow the steps below to run the project locally.
 ## 📥 Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone (https://github.com/BSCIT-445-11914-AAYUSH-RAJ/Affiliate-Management-System.git)
 cd <your-repo-folder>
 ```
 
